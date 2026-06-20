@@ -1,0 +1,52 @@
+spring:
+  application:
+    name: movie-backend
+  
+  # 数据源配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://localhost:3306/movie_system?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+  
+  # Jackson配置
+  jackson:
+    date-format: yyyy-MM-dd HH:mm:ss
+    time-zone: GMT+8
+    default-property-inclusion: non_null
+
+# MyBatis Plus配置
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  mapper-locations: classpath*:/mapper/**/*.xml
+
+# 服务器配置
+server:
+  port: 8080
+  servlet:
+    context-path: /api
+
+# JWT配置
+jwt:
+  secret: movie-system-secret-key-2026-spring-boot-vue
+  expiration: 604800000  # 7天(毫秒)
+
+# 业务配置
+business:
+  seat-lock-time: 15  # 座位锁定时间(分钟)
+  refund-deadline: 1  # 退票截止时间(开场前小时数)
+  payment-timeout: 15  # 支付超时时间(分钟)
+
+# 定位：逆地理优先。init_data 中前 5 家北京影院为 OSM 采集+GCJ；若执行 cinema_nationwide_seed 则大量为脚本生成占位
+geo:
+  reverse-enabled: true
+  # 腾讯位置服务 WebService Key（可选）。配置后国内解析最稳：https://lbs.qq.com/
+  tencent-map-key:

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <rect width="256" height="256" rx="48" fill="#ede9fe"/>
+  <circle cx="128" cy="134" r="74" fill="#e0f2fe"/>
+  <ellipse cx="92" cy="86" rx="24" ry="16" fill="#e0f2fe"/>
+  <ellipse cx="164" cy="86" rx="24" ry="16" fill="#e0f2fe"/>
+  <ellipse cx="92" cy="86" rx="10" ry="7" fill="#a78bfa"/>
+  <ellipse cx="164" cy="86" rx="10" ry="7" fill="#a78bfa"/>
+  <ellipse cx="102" cy="130" rx="8" ry="9" fill="#111827"/>
+  <ellipse cx="154" cy="130" rx="8" ry="9" fill="#111827"/>
+  <path d="M118 148h20l-10 12z" fill="#111827"/>
+  <path d="M114 166q14 10 28 0" stroke="#111827" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <rect x="74" y="176" width="108" height="44" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="3"/>
+  <text x="92" y="204" font-size="18" fill="#6b7280" font-family="Arial, sans-serif">TICKET</text>
+</svg>
+
